@@ -66,6 +66,6 @@ powershell.exe -ExecutionPolicy Bypass -File .\build-release.ps1 -CleanBuildArti
 
 The script publishes a self-contained Windows x64 executable, builds the installer from [installer/IP-Ping-Monitor.iss](installer/IP-Ping-Monitor.iss), and places both files in `release/`. The optional `-CleanBuildArtifacts` switch removes generated `bin`, `bin_tests`, and `obj` folders after a successful build. Existing files in `release/` are replaced on each run.
 
-If the executable in `release/` is running, build into a versioned folder instead, for example `-OutputFolder release-1.1.1`.
+If the executable in `release/` is running, build into a versioned folder instead, for example `-OutputFolder release-1.2.0`.
 
 Copy `release/IP-Ping-Monitor-Setup.exe` to the other Windows x64 PC and run it. The installer adds a Start menu shortcut and offers an optional desktop shortcut. It installs for the current Windows user without requiring the .NET runtime or administrator rights. The app's configuration remains in `%LOCALAPPDATA%\IP Ping Monitor\config.json`; uninstalling the app does not remove that configuration.
